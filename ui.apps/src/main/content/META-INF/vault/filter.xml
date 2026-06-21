@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/apps/milestone/clientlibs"/>
+    <filter root="/apps/milestone/components"/>
+    <filter root="/apps/milestone/i18n"/>
+</workspaceFilter>

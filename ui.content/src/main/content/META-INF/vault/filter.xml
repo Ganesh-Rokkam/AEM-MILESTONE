@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/milestone" mode="merge"/>
+    <filter root="/content/milestone" mode="merge"/>
+    <filter root="/content/dam/milestone" mode="merge">
+        <exclude pattern="/content/dam/milestone(/.*)?"/>
+        <include pattern="/content/dam/milestone/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/milestone/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/milestone" mode="merge"/>
+</workspaceFilter>
